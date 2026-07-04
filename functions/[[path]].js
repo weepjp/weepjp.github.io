@@ -3,22 +3,31 @@ export async function onRequest(context) {
   
   try {
     const response = await env.ASSETS.fetch(request);
-    
+    const url = new URL(request.url);
+    const path = url.pathname.toLowerCase();
+
+    // 1. もし正常にファイル（本物の画像やトップのHTML）が見つかった場合
+    if (response.status === 200) {
+      // ただし、Cloudflareが勝手に「存在しない画像」をトップのHTMLで身代わりさせているケースを検知する
+      // URLは .png なのに、中身のタイプが text/html になっていたら、それは実質404
+      const contentType = response.headers.get("content-type") || "";
+      if (!path.endsWith('.html') && path.includes('.') && contentType.includes("text/html")) {
+        // 強制的にブラウザ標準の404エラー画面を発生させる
+        return new Response("Not Found", { status: 404, statusText: "Not Found" });
+      }
+      return response;
+    }
+
+    // 2. 最初からステータスが 404 だった場合の保険処理
     if (response.status === 404) {
-      const url = new URL(request.url);
-      const path = url.pathname.toLowerCase();
+      const hasExtension = path.includes('.') && !path.endsWith('.html');
       
-      // 画像拡張子のリストを定義
-      const imageExts = ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.ico'];
-      const isImage = imageExts.some(ext => path.endsWith(ext));
-      
-      if (isImage) {
-        // 画像ならリダイレクトせずに、404をそのまま返す
-        // (これでブラウザ標準のエラーになるはず)
-        return response;
+      if (hasExtension) {
+        // .png などのデッドリンクは、文字だけの404を返してブラウザエラーを誘発させる
+        return new Response("Not Found", { status: 404, statusText: "Not Found" });
       }
       
-      // 画像以外はトップページにリダイレクト
+      // 拡張子なし（/aaaaa）や .html の打ち間違いならトップページへリダイレクト
       return Response.redirect(new URL("/", request.url), 302);
     }
     
