@@ -1,38 +1,30 @@
 export async function onRequest(context) {
   const { request, env } = context;
-  
+
   try {
+    // 1. 通常通り、指定された静的ファイルを探す
     const response = await env.ASSETS.fetch(request);
-    const url = new URL(request.url);
-    const path = url.pathname.toLowerCase();
 
-    // 1. もし正常にファイル（本物の画像やトップのHTML）が見つかった場合
-    if (response.status === 200) {
-      // ただし、Cloudflareが勝手に「存在しない画像」をトップのHTMLで身代わりさせているケースを検知する
-      // URLは .png なのに、中身のタイプが text/html になっていたら、それは実質404
-      const contentType = response.headers.get("content-type") || "";
-      if (!path.endsWith('.html') && path.includes('.') && contentType.includes("text/html")) {
-        // 強制的にブラウザ標準の404エラー画面を発生させる
-        return new Response("Not Found", { status: 404, statusText: "Not Found" });
-      }
-      return response;
-    }
-
-    // 2. 最初からステータスが 404 だった場合の保険処理
+    // 2. ファイルが存在しない（404）の場合のルーティング
     if (response.status === 404) {
-      const hasExtension = path.includes('.') && !path.endsWith('.html');
+      const url = new URL(request.url);
       
-      if (hasExtension) {
-        // .png などのデッドリンクは、文字だけの404を返してブラウザエラーを誘発させる
-        return new Response("Not Found", { status: 404, statusText: "Not Found" });
+      // パスにドット（.）が含まれている場合は、画像やCSSなどの「ファイル」のデッドリンクとみなす
+      // ※末尾が「.html」の場合だけはページへのアクセスとみなして除外する
+      const isAssetFile = url.pathname.includes('.') && !url.pathname.toLowerCase().endsWith('.html');
+
+      if (isAssetFile) {
+        // 画像などのファイル不足は、余計なことをせずプレーンな404エラーを返す（ブラウザ標準エラーになる）
+        return new Response("Not Found", { status: 404 });
       }
-      
-      // 拡張子なし（/aaaaa）や .html の打ち間違いならトップページへリダイレクト
+
+      // 3. 拡張子なしのパスや .html の打ち間違いは、トップページへ 302 リダイレクト
       return Response.redirect(new URL("/", request.url), 302);
     }
-    
+
     return response;
   } catch (err) {
+    // 万が一のシステムエラー時も、安全のためトップページへ戻す
     return Response.redirect(new URL("/", request.url), 302);
   }
 }
