@@ -16,27 +16,11 @@
     "n": 2
 	},
   {
-    "u": "https://weep.page/",
-    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAElBMVEX////17eWYmJgAgAAzMzMAAAAak0HiAAABjklEQVR42u2VQWrsQAxEC4EO4MXfC53gwyc3SPbKT+r+V0ncyF2knZ5VlikYeiw9qSRjz+BX34okH2Vb92gBgJMzBHhHQb9qeOvV31+P46RZkEbSu/FxHOX0xblmz0/gz9vfzksU8PoJ/HtagNHf0R7k21OtAAGiW7y/kCsAAc7352diFcvrAsgXraUhqHHIGjVd0EcJGB9Ztofc1P0xIAmYbjtAewBgDyZAakC6XbI6onkW14LXBHRInBHeHVSgDGsFWOvVntADvhK7etWVjv27tcnrpnOf2Iutfb6PDchCGBDAZg0iI8IScCAzbjeKCUTAYgCDAEXAK85YIHBFM8ES8B8RCIMNM8uEfSFoZoHIE7BMGyYJJwREIA2GuhwSwATK2iK8gWEBvXmIxGkOr8zeIuETAAKZGEvkUAQggICNHeRqGaNQQOJEUBAx6Tl5jKZjScAuQFZ2ApaWp6BCuH7iHZndTYVwtiBXRI4ZBRRAFpsuIEXPoFOC2i2UHsF6+E44vYENBZfDDvqx/8kPwyl+opev0HYAAAAASUVORK5CYII=",
-    "t": "ウイープ・ペイジー",
-    "d": "weep.page",
-    "c": "Websites",
-    "n": 3
-	},
-  {
-    "u": "https://kusaneko.com/",
-    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABAAgMAAADXB5lNAAAADFBMVEUAAP/////bVI4AAACRcOTwAAAAAXRSTlMAQObYZgAAAcFJREFUeNqNz0GK3DAQBdDqhckF0sx1+ggO9EerRKfIckb3kRbaBzo+hcgye2ctAgKpUlVte3qSLOYbYfSwS19EdAJmkpy3N03AlSR4A/ZhvcPZA+a+71Bw0RG8AUKFxo3b1QCjG4R1MTihLQYcD8jF/thg2sCvO7iWaugI8YA1sWTEmHeI/8C3GFMTgIFMs7wLyuW/4A5IZTaIf8GX2HaoWuQc0ngLIzetpatDoeVVN03WouDa8qslfYacq7AuySAOGXKhkzcYAhxjnxXGBovAVZrHV9Cpk9TIB+SiIOem9gov+QGSwMjjASpNLTGveYNY6alFlshQZoFOT2vsgTUGN/ICAMIdcicfFSwvUqxTGLH7fkBRuAUGHBuAMOISuEDWsKbiOfgC5nqHs8Czq2BX21bdAB0P8NmVHaqB9ztkgRazYyA4PWUx4NIBz1Ao9EEAEte3Yk8jVlgUsgCvFSwpGzgBp9A3gF+1FaCQFoVR8SxQMb7nfqWz5w4P+OKYF4EpMMPJGBzwm+3y8Pyzf51pQgkdruv+R8dMJ21dADC7UnFRcGypDhAgAoIVg4YMoFA/7UATLARcPxqcoJGOMxH9Aae+OLAyvlm1AAAAAElFTkSuQmCC",
-    "t": "くさねこ",
-    "d": "kusaneko.com",
-    "c": "Websites",
-    "n": 4
-	},
-  {
     "u": "https://weep.fanbox.cc/",
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUAAAD68Yr////AZNofAAAA5UlEQVRIx62UyxbEIAhD0/z/R89mVB4pwjl1VWuuBAXxDAc+B4AZAAQCNz05A0j6EFAesIygBpAH34G9vseaSyCpSVLpn7/VrD5x8j0UciID1fbK0kWek77qA9HQ++LoAegBx64hSkCZKq+AIkR1xfbIm4DIu046ZgFIwJyODwFV1IDTRYurp1ZzxVyTwbWGPS0AYxenHUFtaQtWcjD/VQiEAzkfL4DSjQBXQeAAIC5vAkdjCtiK7+6P2f6ubdGFRH81Gv2thMoSaYWINdgDdlc0gVyBNSB7vgDsa9UDqtItH9we8APQ+Q4X0XZX9AAAAABJRU5ErkJggg==",
     "t": "fanbox",
     "d": "weep",
-    "c": "Blog",
+    "c": "blog",
     "n": 1
   },
    {
@@ -44,23 +28,23 @@
     "i": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBgCdASowADAAP4Gyz182LamnI436wDAJbADFyAelfz12pQPddg+Bx1Gjf/2P+pux9NUpB596PmcMC0GbhkugAP7TEjGKP7IlqNp5TNatyuUwkxbwO1QYr+axi2IxflmzSjrcOYj3pnwwGRbQs+UY4xdBGnjuoEMCnBkkp/TGrlU5wYVQTcK4EGpAA25s/308L9OS+k624Ab3JdrvA4YLDxAAAA==",
     "t": "note",
     "d": "weep",
-    "c": "Blog",
+    "c": "blog",
     "n": 2
   },
   {
     "u": "https://weepjp.tumblr.com/",
     "i": "data:image/webp;base64,UklGRrQBAABXRUJQVlA4IKgBAADQCACdASowADAAP5m00GA5Laklrjv5myAzCWYAuOh7BjtNIDWNtIdmpy0rYVUHmvzReaScvQEpK6U8EcV4FIa3krO2lamR1+SWa1NdcVAQAP7TO6LAaBkcFGs7y5C4WTMjfh3pgnm9UUQRtI1R/GIaBkn+CytCNWgRPAHwDIxmzxMgWwLVrF0b7aGRFcH1UHR1S51NDuIp3O0Rkk7R318Zur1c+zEAdIniX5LRx51RrmQMoroTabjBhS1JNFhJPw4yZYnjcu7G+F+/H+czs5t7H7W5NdVM3ppiBZwFNXFn/4rc3flJmZloEkBzoBagE4wkKjx+fgfh8ddC9Fp1sqVFs+ln6mrJZMUfwrTOneaLJ0NcxsRRjVaFCRzb8LfwD0DvqE65j9rAL20GTWSX0LuvlTBglLAOPQiPKPmTUKf7FOyTnyAmQ4ebTqYkRl9xjvCcZF7X1LfnsmE70ut4yq2MGG3mLOaVSC9FsNyPaq3eAhzf8QSDLUtP9/hxTmQBK5QGpK5CUhao1hyhFaLJU4eqpUxrOCnETpJiJXYSe0EO/wu6QF6PYAAA",
     "t": "tumblr",
-    "d": "weepjp",
-    "c": "Blog",
+    "d": "weep.blog",
+    "c": "blog",
     "n": 3
 	},
   {
     "u": "https://www.shii.net/",
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwBAMAAAClLOS0AAAAElBMVEVGRkb///8AAAD/jo7Q0NAAAACnOsU7AAAABnRSTlP//////wCzv6S/AAAAoklEQVQ4y62TQQ6EIAxFv4nsrUeYE0zCBTTpAdxw/6vML8iMTlwI9Ye0SR+hpRSkog0/m4VegEFAZesCG6TKWPCB+WVh2glcHhBjtJBIfHuBqu7ljnoqtxXQjaqr8HRdwH1knYA51trEYG/DHR7ARy3WosccrSDfvEzJRRPvA7osy1FnrhN8bz7hf3bbwd64kM4/qh2Ucg9RF6hz9gAAUnKCDw6/4evuPYX5AAAAAElFTkSuQmCC",
-    "t": "Blogger",
+    "t": "tumblr",
     "d": "shii.net",
-    "c": "Blog",
+    "c": "blog",
     "n": 4
 	},
 
@@ -76,7 +60,7 @@
     "i": "data:image/webp;base64,UklGRkABAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSDIAAAABDzD/ERGCUSRJkTgEIAlpIA1JCCDIvb/7jej/BHSIE8qC+rShffNDN7SnBfVpQhmQAVZQOCDoAAAAkAcAnQEqMAAwAD/9/v9/v7o0MiOKA/A/iWcADCpTMfuv+2qQZ+LJDL4W9O9TnXxXXH3zYhGd6RzArvVpbyllxCO+GzAAAP6ch7mXV/uvo9mi9HyJL02Q39Ud0ElkL0ni5ZfIvRe/GYfsuNC3FVuFCgljbx2dYdmyXUc+X2Wil85aHlXD8Brj7F1AVLIIWkboz3AVh4JJxMC2YwIT3K8YFR2NAJKg1bkEdgi9Kd55upHrxn6TsfjkqzeumR/lysJ6fWP+KOYiQDxvCdEz+gX79rx+PD3xfmGv21fwKxRRL68srg54mYAAAA==",
     "t": "X/Twitter",
     "d": "weepjp",
-    "c": "Social Media",
+    "c": "social",
     "n": 1
   },
 
@@ -85,7 +69,7 @@
     "i": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAAAwCQCdASowADAAPx2It1etKKSjo4wBoCOJbACdNABIBh7nHdtfuAN5u3l5GgrgJUD2rPZloIHOIPTeMRHpm55nrh0g3XuXUKlmAbadMeD+fBAAAP4MsTKsUBXYXxu9d1mh1F/8s/1F3lZGT2HnJ/8K1Eg92mti89TqVecYhMNdE2MDQO2WuwSUxDoe6X/8DCd0dKfdhHego7VrOHk+xM4winqxEu4WMgGpKBvy1475dZUsNpabdXNRjkNGUtcgDI2AB0BUs4bGPdoQfhgVVG7zf+RP6xxEBbXivi17jssxOlyh9HH1OAHsTuD+lOwC//VWe9MtQFSMZFxecsj33ClI3aReuBQutNgELnCkbIzPetqQYOHYX03Vzsjvo67Ah8FMiFhTQ7V3UAoiDg52p0k0q6lrkX8FKGga1qk89tBLLdngAAA=",
     "t": "Bluesky",
     "d": "weep.jp",
-    "c": "Social Media",
+    "c": "social",
     "n": 2
   },
 
@@ -95,7 +79,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEX///+ZAJn///+EzmbqAAAAAXRSTlMAQObYZgAAAIpJREFUSMft1dEKgDAIBVCv///R0UM1TXOXtYjIpzQPKyIVOQJ5SBC4DrL9RABOAJwAOAGQggWmomsk2SZ8+95kswiotj02i4C24bIaaA2ChzHVBDhryhEorn/wNZD+Uy8H3WNjKpg8+NhRTM7uke0j7la9Ect9OS4eOEIuPmmnqE+kwZ2i/9Wj7gXk/ghXOGY05AAAAABJRU5ErkJggg==",
     "t": "Fedibird",
     "d": "weepjp",
-    "c": "Social Media",
+    "c": "social",
     "n": 3
   },
 
@@ -105,7 +89,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAx0lEQVRYw+3ZSw6AMAgE0Llo73+MujV+2ilQIApxJ+JLVFIq+iwamu0xvh08KQwL/pQxC4GaRxNiNXcTwjUXEzJozqasINkLaJJ5uYoF8e1K09hYEN/NlX2fAnUuljI9QHyoQOIHRFYwAC2JySJy0NacAhWoQAUq0C6Q4cquQB8E+Q8eBbKdy/xG6QyUFKD7cjsM9DauBGw2jKe2ZZBYT46RQtC+kOyg/RiUwWSwLTytoAV1998Jc5C5yQAUZcL4dDqQnrX6lR3K2facQjhuWAAAAABJRU5ErkJggg==",
     "t": "Fedibird Nightly",
     "d": "weep",
-    "c": "Social Media",
+    "c": "social",
     "n": 4
   },
 
@@ -116,7 +100,7 @@
     "i": "data:image/webp;base64,UklGRuABAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSGMAAAABDzD/ERHCTSRJjlSnfsyDsFAW2q33tB7KQVjzdBszrwlE9H8C+PrVAEUdUINFNhuHbElIduQiJU1F/hHML9Vgeel46XrpH+/SJHUvXELKV3bL6AApBWNgwKUOOASwJFfNfRgAVlA4IFYBAABwCQCdASowADAAP2Wax1uzKigkJzgNsmAsiWwAsR69gQyIqzoxssk7yu6Lg4WwQ8vH09DUHiW7Xv1P/Prf+/uZfvoKxZA4nwZQGuhj5N4B0x9/WAAA/uQX8Mmfm27je8ptFEMA7cf/8lP4z8mvo5uxRH0+gDConbuGzixBP8znLVUdJtNi0HSo9fykWl4v4MugxfCYlbu3ror4vuKLE6qbxH/UiB0u8JxCAz5HdRY6SU5y+YPnSVaTzFePDsCxQlJ71UOepMDLL3H23q4zA1Gea5w6xjII1VycV7wfRsMo66xHLqW6iDs2yRhLOS7kZUihvBHtJiuEGp85kbdSfo0uwL3dM9T+Bm+ZfU670dNUGLvGvXnvwfP/jY/Z3QgsSj3lTBg/LFO1bNCZZdIYuk935rSFVhYH0Y/ZyoQN1h3Cpi+BtVHDH/rpXD+hpLLaleLrmz0w2AA=",
     "t": "mixi2",
     "d": "weepjp",
-    "c": "Social Media",
+    "c": "social",
     "n": 5
   },
 
@@ -126,7 +110,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAdklEQVR4AWP4jwcQI/nmFQp4gyx5xTcSBfheQZI8FZmCAiJPIessrkYBxcg6b0+ZjQKm3EaRnIkCSJZcDQQ4JKc8BjEfT8EqOekDiPlhEvUlRyVn/odL9n9Hknzc2d8/8xWY+b0fCG6jJM0PH0BmQmQRTPJTPAA9xJD6hxXJhAAAAABJRU5ErkJggg==",
     "t": "タイッツー",
     "d": "weep",
-    "c": "Social Media",
+    "c": "social",
     "n": 6
   },
 
@@ -136,7 +120,7 @@
     "i": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSIoAAAABd6AmAJA2zYYL3AW8zGFEBIS3n/ft05GQ4bTWtqd5KQMwBRqJRLIBqg+Aw9Zkiur7CEyQExcb2csaPLFREf0XCBA0ECF51fo44iyyJDnTz3fUS2hIxesLHFw51y+yNIIXY7AnX6h/psQ3Sv2grJ6Uw5ty+h/Ce+F98R55v7x3/gf+E/yfH36F/yZWUDgguAAAALAHAJ0BKjAAMAA/vdzlbT41LimjiQPAN4lpAA6NaV6zoPIiTqovR7lDIddRHpFqR+G2EIwe+WNnmfe4Dp0aJPjY4VuJeAAA/uiyEOjQGeb0VjWcPVU4fPgZ8r9Ghg+gOYf3htI0LciQammxwbFw3QKh29bGxJILV++qClIBqXjCFW+RPwpYuG1bVYps6h9s4PxSmb3ltxxNJXsfpAdLyGOXxzyv+erX6IEEbPXGH0oqVg/eumAAAAA=",
     "t": "Threads",
     "d": "weepjp",
-    "c": "Social Media",
+    "c": "social",
     "n": 9
   },
   {
@@ -144,7 +128,7 @@
     "i": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAADwBwCdASowADAAP63M12Q8MyqmqqqrgDWJZQAFEB7iXp7BZC4V3ri6v8dwq748EPJ/Z7HgA8dNtieeo/Dyminr3i6oETmxQ4AA/u/6Ze4oEZsOPkfHELXS41Y5+exLnxfd9qa7ezZnE5zdhmiWyuPGGLSv/AuZ4web0WOgg1tIQDkT3xQQ9MuCUi5sAABr6WJQkNIvnAga5TSRdSrvWXos2vmON8lZnm6wA4NreWJJfAbOrwalDuUWXJkDGm4X2J3oG1sgsRefwSulKKseE0yCPNt76DtcI1LMRtwy9SYQ8kAxfFzBrAAA",
     "t": "Misskey.io",
     "d": "weepjp",
-    "c": "Social Media",
+    "c": "social",
     "n": 10
   },
 
@@ -161,7 +145,7 @@
     "i": "data:image/webp;base64,UklGRsYBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSHMBAAABkGzbtmk769m2uV/Rto3Ytm3bdkpm1ckH2MZ5tm3P4Nx99zupphARE0DcPhceTNAiNXWnPjjnQaK19w+gYpomn/asSgxt0xSlfxVA1RwdHt3FdQAu6IqinAoA9Sv0VRmsbQJQnEXCtcYVA2jdYiRnvKMVQN5oLXGkkfkDQOchs78sD3cA+JShQcMa/xlA/wkzIqszPQDex9FwR74eAvrOWtld7AUGn4aRQA2XiBje6NW1APpv3ekHULU6KoY3wvEvg7mvGlu4m3vB2d/C3/Bqhi5pzm+CgptnaLi/hKKf2sVXK6ssKK1OWTUJikv630R1fESFsop8bZ4o664FZRQpKS+NSDPu6gcpLy8vr0VuqFLKUylVDsk15+Xl5UnvL8VqEhEZODLGmPfSZplncd5MpXfCa5maBd6MMeZkQPx6u3oBfI8h7sQCAB2b9Eis+cUhVI8jNSc3ov+0OYl2vC4t1VFHe0X+FUcSb870SG1dZkn/NgBWUDggLAAAADADAJ0BKjAAMAA//f7/f7+7tzInKAPwP4lpAAA1zLBt2QAA/uIPF7d6AAAA",
     "t": "niconico",
     "d": "user/4597470",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 1
   },
   {
@@ -169,7 +153,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwAgMAAAAqbBEUAAAACVBMVEUBlvoAAAD///+9RwNwAAAAAnRSTlP/AOW3MEoAAABySURBVHjatdKxDcMwDETRHwNpPIqmyAhpvA9HIVIRN2XgQiINWIUK/+41EggcB6ODb+LNJ/G64tkamxImxcBPknVIkldEhQaCAqfJOow9AZv8DgEs4P61yadBS5xN7/EKq6AjmjwBLGJ3lpov5DqkOrE/LspJPROXYAQAAAAASUVORK5CYII=",
     "t": "pixiv",
     "d": "918181",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 2
   },
    {
@@ -177,7 +161,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEXrOIInksr////agCxrAAAAAnRSTlP/AOW3MEoAAAB7SURBVHja5dYxCsAgEAXR+f/+hw6kCkRkp5AUmVL3VRYuScKwJCFBlBBUHrCudwzro+G4IG1rSOtE60TrRDWQos8AAzZHsL2cARiJ5Y0H/BH0DJAv/ToagL7iNEACTgMcAAdQgE2boa8BEuAAOIAD8qfuoU3ALyd2/bkA1wgFzbc4cygAAAAASUVORK5CYII=",
     "t": "piapro",
     "d": "weep",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 3
   },
   {
@@ -185,7 +169,7 @@
     "i": "data:image/webp;base64,UklGRroBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSFYAAAABDzD/ERGCbW3tSV6ClSxga1CRxbDRGCUjULpHOuqI/gsJCJJqBm4zqKCGBjqjTuhhF4OCORhLmBKdMlyvQn8k80e5fyiT86O/fkfzhvuPecy8Z57EL1ZQOCA+AQAAkAkAnQEqMAAwAD9NlMBVMKqnIycu2hApiWwAuGnA135LBj3qdW71V7Z3cW/6K+WSI9NjkAJV6Edoov5w08wrfhGbszQ79n/iFnAhalkPrTGsP630AAD+78JAQQdrFQ49b35di2KPEpK+Uy8vc+cHzNU1bz9/PaKq0G6bgcUxbR+yGXkPZ3IyZ24wS6rUfso4o/GPavnfiPrWXVpu8mvgzqK+OMv77fJHJI9BdQIvFZ5D60b/bpBTgZ3hBjzGSp02LiKI9uoY1wCNYY/u35XXFcEEn9163Ff4say6wlzXzxsJcTFTqJP+nA1xPpQlCoQ0EOGAvjoGt/bgFo4/dCCAYDVbzuAFjwgHRdZjGpfaAlTk4qCCCk/EhTCZO5FhnFJ3YSUTx0D4NBj79+SdhjJNf85FY9zUMGaya7t+AAAA",
     "t": "哔哩哔哩",
     "d": "bilibili.com",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 5
   },
   {
@@ -193,7 +177,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAkUlEQVRo3u3ZywrAIAxEUf//p1O6EEoX0oImmeQKWQkyBxFfw8yGckmHBwAAAIDsgLs7Q/0GZAn+AaIRfAEpBFAJ/0IUAaiFfyAA1APMYaUBs8kDTiNcACchroATCHfAbkQIYCciDLALwQy0WwPsA+zEXc5C3AcAqAF4VskAUEJY2bfR7BBr8z8gVAAAAAAQWxfiWOk+QNEDuwAAAABJRU5ErkJggg==",
     "t": "YouTube",
     "d": "weepjp",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 6
   },
   {
@@ -201,7 +185,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAATlBMVEUABgAAAAQAAAMAAAADBwoDAwgEAAcJAAELAQULAAAOExMPEBQQAAMTERsTDxgYGSIZAAAhHSUjHB5ydnru6uvz7/f///X/9///Tkr//f9bkL3QAAAAqklEQVRIx83UQQ6DIBAFUFAQBAQUlPb+F+2kpITExrLp4F9MPpG3AKPkeIcQklIyxhy/QnCBEOI+IITAGIOZO6U092ma9n1flgUfQDjnuazrCpustdCHYYDunOsCpJS5bNsWY1RKQR/HEYDWui+AC/Xelyue5zl3fNAYNPBoCCaAxfOT8rjutUED5x1fcRdQZjlSPbuDWt4NXL3p/4OLY+CDxq8UB9zsv/QC1G7E4VtPyDIAAAAASUVORK5CYII=",
     "t": "YouTube",
     "d": "xweep",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 7
   },
   {
@@ -209,7 +193,7 @@
     "i": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAADQBgCdASowADAAP1mQwFiyKacjsdzN+kArCWoAt+vIBf/0/tiLv/O+3yydBMh5d8eBLz9ILx8sK3mZD93EDAAA+daF7RR/TUsNWBf1KuDIQj86UHcjcJi8zgrQZrKHVYlqjul1wRmDsN6SS5EnAoZ4434UWaX7yxT+Vy1q4s99RC8dHzp4FZ5YLAuR+2cNSquzAJyhpQP1fR0nDUnxDe7Kk/4vd1NAgIuam0opspZxe+VOAB7KmzQe0QuOYTuH/fbtERUN5tYaJQNohrB0WWnnNrTrfXE650T1TQW9TVQWB9+LbUAAAA==",
     "t": "Instagram",
     "d": "weepjp",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 8
   },
   {
@@ -217,7 +201,7 @@
     "i": "data:image/webp;base64,UklGRmoCAABXRUJQVlA4IF4CAAAwDQCdASowADAAPu1gq06ppSQiMdZqATAdiWQAxms2ybdrOBX0AbZXn2fRjpgHSk/5l9amO1n0YuqYbk+NbLKMd5O8Kf9BU8SMtuToBDUWRB2Xy/hzN8b6GvKQqMhnyDkC8Z+gckYMzzQPrbXkRVj6VIAA/v35RyhTMbO7o1k7Vj9L+riQLnHiN35BJAnfmCB+MSotMQbyyLtMPr99S+NpaUFiRxpq/YF3g4OzzhvtpFwvWrTV4D2fVo6CxSvBszA+0lznXUiGv/uIx7x/9GVScwXDcjVb9zSRysTBu+8UqVleL5YduiQCFZF0K7DWiZ3x5ANBXjLtjyvLU784AFdfmOapHkgsTforgfYt1WgnWwSUnRT/HlxUD9RAbK5iWgJx/AxGNYIpSQRrlBWLuTAJcmJMXUMPS0X2X1n9pV4K3u0eCjK9BmyzrsNYM7IXtFcM2Ti9iFoJuDyBMVecJCwfszIxgEWIgIoKT9thta1udg+hCEyLheLuF5Go92WODWU9zb+Ni1/4WMdxe/5aSNJXPRSNJ+thRdvAYbtU8UM4ltLx7zBu5BaP3SF2OmDdQsGfqRCJbtXVkq1NYk+fESe8GVuILImOrYI18+pVdwzFk2SdgDZtGfA4O2XGQarRJlIds+/cXM5pTW1PLMbpoIUhZl6BdmIyS4+eFK3VyRATkMzSZui/XMWhLrpp7OGYVArxpEDe7M7TjK5I8DHawFRZ//iMqg473+P0ffEwvpC4aZNJVyEKCxPnf2ERo28hIldKlr8gRLkl2Tup5k2bx2j7I33jDIAvCTADjAAAAAA=",
     "t": "Flickr",
     "d": "weepjp",
-    "c": "Video/Illust/Photo",
+    "c": "visual",
     "n": 10
   },
 
@@ -235,7 +219,7 @@
     "i": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAACQBgCdASowADAAPpFCl0klpCGhKrqqqLASCWYAzP+9+gfir+KrPxxa5u+aIlKjt+Z7hnQRHxgmKj1IUpQAAP7Ogv/7O4Pc1/mf//3BtsFPfpQLe33CR81qvhwUfVjEIuQW5z/8+fT1brB6vnJ4t/P6H7YkV+NGs7dg5j6jiwj9qpj9N3p5WZztWhB1eW91IValQwmiaRICfLMQQBxv33SOnx7v9NW7bPrHuYbkCaRVFvDOifBjeOO2UIOYOtkzbmfz0Wfdby6vrzsK96dCcLELloPv5EIGKF90ZXWfy8PMTvxRkY4DD5vRdlpP1+0mwRSjWI5Dh5WAAA==",
     "t": "SoundCloud",
     "d": "weepjp",
-    "c": "Sound/Music/Song",
+    "c": "audio",
     "n": 2
   },
 
@@ -245,7 +229,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAA4klEQVRYw83YyRHDIAwFUFWS1tJzKsotk4MHoeUvjK8aPwMSwhHj8fq8f09Ixr/g/Lg44Kw2BSLb0uyYdjUjE4LSZ6E1NRNHUzB5gZia3MTXnEwqTQdEqBpX8cyTJ4/hH88C0O2CNNZr/gGnl57nEFf0yiB0YitBj6wRaDHJkz0EbfA6s8hpzu1Ahb1xuWRb2X4VTm508hB5tmvqUOF8Xb9JTefSpw7lkcwiVNto0OQqdLGc5Hr+DHTOu4BGxd0OFG5Xab4JW2dRoHD7YSVpAZQsXjvM0CyyAjGMKM07jWTsCr5bEB36CZiTNwAAAABJRU5ErkJggg==",
     "t": "Spotify",
     "d": "weepjp",
-    "c": "Sound/Music/Song",
+    "c": "audio",
     "n": 3
   },
 
@@ -255,9 +239,14 @@
     "i": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAADQBgCdASowADAAPwFuq1ErJiOnKqqpYCAJbACsM0wEV8hf8BCGNtHgQBQPd9Ui5O4dObWuSw2F2NYCaxshN0AA/ut/tTxqkBtf/Rh/nf6MP4on/VaYNhdUu8VyUpI2DwhosuaaGkcPAdw7vrf8JrlBrZ4w7CxnrD4Wbi7tQ6nmbfwRtxKrXC9CM04wUt6yhhD0RPFs2RgK213c/UVxeDQ7pOfamTmQI0GNl268vuu0hVq9NSJw4TgcgIC3dSTJfgayhuTSxt1KnvhCUn9V2f8wE0IjKfXUwBYW3VazTNnckXbHEjpYaq9wIcHQRJiHTB5j/hbZg1WhU9Z1mGyzdTdwvGTiaPqAAAA=",
     "t": "Suno",
     "d": "weepjp",
-    "c": "Sound/Music/Song",
+    "c": "audio",
     "n": 4
   },
+
+
+
+
+
 
 
 
@@ -268,7 +257,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAkFBMVEUAAP8AAAD4zwP4zgT4zQT4zAT4ywX4ygX4yQX4yQb4xwb4yAb4xgb4xgf4xQf4wwf4xAf4wwj4wgj4wQn4wQj4vwn4wAn4vgr4vgn4vQr4vAr4uwv4uwr4ugv4uQv4uAz4twz4tgz4tQ34tA34sw34sg74sQ74sA/4sA74rw/4rg/4rRD4rQ/4rBD4qxD4qxFYg2BZAAAAAXRSTlMAQObYZgAAAY9JREFUeNrFz9ly1EAQRNFMDDaYbcwOw76vnv//O0qhbl0p2io5ph98Xia7rMwIa+4WcgJOMJdv4Paak1US7hxHk9N11xk4y5ympMHdzFlKg3s9FM5T93OSHuTOc5Ie9pEebbIHEQA93rDbudoButhgXAB6krMH5Zcz9DTlwbPBGFp6nnJ4MSIGaLO/yC29TDi8mvCa0+t1Dos3T+jNOofFmye0X+Ww37+FQ4nQuzUeLC8coPcBNtHlAS7QhzmHJoIT9HHGoc3gBH2acWgjuEGf4TBFMjhCX+CwiGivNenrxKFm4tUDnqK+TRyWEdzLz/SFvlcO5BLB3YEP9KOyTST/nDPqSb8KhyaG2IArTvpdOMwj4GJ+05/CdhvD34mLIUP/Rg5tDKwO6jZ0OXIgXoLRMG1Dh5HtmkqEKz6Dli0iqG8NkGDq1x9YaW8OEJp6PkCRXzftZIAFUO8aOCAZqJJyPoC0uz3A329wwNsDIR849P4Lhw3tgA49+gfUPRBufkCd/f6B0FHvHMDRdRxZ/w93cLJaxyvruQAAAABJRU5ErkJggg==",
     "t": "アルファポリス",
     "d": "weep",
-    "c": "Text",
+    "c": "text",
     "n": 1
   },
 
@@ -277,7 +266,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAD1BMVEX/////AACU3egauM4BqsSAR0D6AAAAAnRSTlP/AOW3MEoAAAC6SURBVHja7dbRCoMwEETRyez9/28u2MYEjTH7ILTQeVFkDhLYwKqUUrSYrVvrq0RFqeSBlAW/FrZkQETE8yDTJyK+7wgsAI6AOwDsL7yfcxCfgm1XuvIDYXv/NgUd5VZA0A69g5iArt8swaR/BiLgAigFQCkAaoEeADd9uS8t9GUb6xh3lKPHnowCnKcbjQPD/jWQGPU1Aq51WLyfNlBV8kID57FNENBCaAYtBrxF/9Q8vgnkl5Ps+vMCDp8D9Ygma0kAAAAASUVORK5CYII=",
     "t": "小説家になろう",
     "d": "weep",
-    "c": "Text",
+    "c": "text",
     "n": 2
   },
 
@@ -286,7 +275,7 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwAgMAAAAqbBEUAAAACVBMVEUnksr/AAD///+EQfg9AAAAAnRSTlP/AOW3MEoAAAA6SURBVCjPYwhlgINQhgAEh5XBAcFhROWQB1atWkUhp4GBeA7TquHCgQDiOFqrKOSQBHCnEJSEhJzEAADpN1GgH9EQAAAAAElFTkSuQmCC",
     "t": "カクヨム",
     "d": "weep",
-    "c": "Text",
+    "c": "text",
     "n": 3
   },
 
@@ -301,15 +290,15 @@
     "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUnksr///8AAACQnh9SAAAAAXRSTlMAQObYZgAAAKBJREFUeNrN1VEKhDAMRdHk7n/RA0NQ8LVJ0xnR+yPIOx9KofaXIOqMFxGj8nmHQEuQ19yrgJ6AnmAtAe6Odr6V/TediyDyeUR7gAbgN0C9R/e1KPbR/cAV+F2A94FFwQMgF+yDjeNtlAIBKYELsBgODejemAsEiEiBRRwiB3Z07uJRAVv8Q7UoriAla5fcEJiWAhuVAJs0ORqWJN99nX8A3FwK9B5WDjgAAAAASUVORK5CYII=",
     "t": "GitHub",
     "d": "weepjp",
-    "c": "Dev",
+    "c": "dev",
     "n": 1
   },
   {
-    "u": "https://inst.ance.tk/about/",
+    "u": "https://ticker.jp/about/",
     "i": "data:image/webp;base64,UklGRpQBAABXRUJQVlA4WAoAAAAIAAAADwAADwAAVlA4IJYAAACwAgCdASoQABAAABgSJ7ACdLoA4wEz/gyUXVa4mCAAzj/dvXP8az3gXHv/ff/WoW9W8rkUGk3N7M//KVOv9r/zmP/3X8267XbUOOOhh/JDdWupNv4Q9AXdB7RhSJ8bdcXJPZa36WmVRE2mu/palZWlFfl/+OtD/cbLEjl6BkU5Ejv/o0fG20QbXZS/8N8oHG0m48jQAABFWElG2AAAAElJKgAIAAAABgASAQMAAQAAAAEAAAAaAQUAAQAAAFYAAAAbAQUAAQAAAF4AAAAoAQMAAQAAAAIAAAAxAQIAEQAAAGYAAABphwQAAQAAAHgAAAAAAAAAYAAAAAEAAABgAAAAAQAAAHBhaW50Lm5ldCA0LjMuMTAAAAUAAJAHAAQAAAAwMjMwAaADAAEAAAABAAAAAqAEAAEAAAAQAAAAA6AEAAEAAAAQAAAABaAEAAEAAAC6AAAAAAAAAAIAAQACAAQAAABSOTgAAgAHAAQAAAAwMTAwAAAAAA==",
     "t": "#InstanceTicker",
-    "d": "inst.ance.tk",
-    "c": "Dev",
+    "d": "ticker.jp",
+    "c": "dev",
     "n": 2
   }
 ]
