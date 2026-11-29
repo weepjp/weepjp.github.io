@@ -48,6 +48,13 @@
       z-index:100; text-align:center;
     }
     header { top:0; height:48px; border-bottom:1px solid #cdcdfe; }
+    .langbtn {
+      position:absolute; right:12px; top:50%; transform:translateY(-50%);
+      font:inherit; font-size:0.8rem; line-height:1.4;
+      padding:3px 12px; border:2px solid #cdcdfe; border-radius:999px;
+      background:#fff; color:#333; cursor:pointer;
+    }
+    .langbtn:focus-visible { outline:3px solid #7a7ae0; outline-offset:1px; }
     footer { bottom:0; border-top:1px solid #cdcdfe; padding:6px 0 8px; }
     header h1 { font-size:1.2rem; padding:12px 0; color:#333; }
     footer small { font-size:0.8rem; color:#555; line-height:1.6; }
@@ -187,6 +194,7 @@
 <body>
   <header>
     <h1>weep.me</h1>
+    <button type="button" id="langbtn" class="langbtn" aria-label="言語切り替え / Switch language">EN</button>
   </header>
 
   <main>
@@ -195,7 +203,7 @@
         <div>Now loading…</div>
       </div>
       <div class="search">
-        <input type="search" id="filter" placeholder="リンクを絞り込み（例: pixiv、音、weep）" aria-label="リンクを絞り込み">
+        <input type="search" id="filter" placeholder="リンクを絞り込み（例: pixiv、サウンド、weep）" aria-label="リンクを絞り込み">
       </div>
       <div class="container" id="links"></div>
       <div class="noresult" id="noresult">見つかりませんでした。</div>
@@ -212,24 +220,57 @@
   </footer>
 
   <script>
-    const VERSION = 'ver.202611300054';
+    const VERSION = 'ver.202611300120';
     document.getElementById('version').textContent = VERSION;
 
-    // カテゴリキーは l.json のまま、表示だけ日本語にする
-    const CAT_LABEL = {
-      websites: 'サイト',
-      blog: 'ブログ',
-      social: 'ソーシャル',
-      visual: 'ビジュアル',
-      audio: 'サウンド',
-      text: 'ラノベ',
-      dev: '開発'
+    // 言語設定（#TickerMaker の編集ページと同じ、辞書で日英切り替え方式）
+    // カテゴリキーは l.json のまま、表示だけ辞書で切り替える
+    const LANG = {
+      ja: {
+        cats: { websites:'サイト', blog:'ブログ', social:'ソーシャル', visual:'ビジュアル', audio:'サウンド', text:'ラノベ', dev:'開発' },
+        placeholder: 'リンクを絞り込み（例: pixiv、サウンド、weep）',
+        aria: 'リンクを絞り込み',
+        noresult: '見つかりませんでした。',
+        btn: 'EN'
+      },
+      en: {
+        cats: { websites:'websites', blog:'blog', social:'social', visual:'visual', audio:'audio', text:'text', dev:'dev' },
+        placeholder: 'Filter links (e.g. pixiv, sound, weep)',
+        aria: 'Filter links',
+        noresult: 'No links found.',
+        btn: '日本語'
+      }
     };
+    let lang = 'ja';
+    try {
+      lang = localStorage.getItem('weepme-lang') ||
+        (((navigator.language || 'ja').startsWith('en')) ? 'en' : 'ja');
+    } catch (e) { /* 保存できない環境では日本語のまま */ }
+    if (!LANG[lang]) lang = 'ja';
+    const catLabel = cat => LANG[lang].cats[cat] || cat;
 
     const linksEl  = document.getElementById('links');
     const statusEl = document.getElementById('status');
     const filterEl = document.getElementById('filter');
     const noresultEl = document.getElementById('noresult');
+    const langBtn  = document.getElementById('langbtn');
+
+    function applyLang() {
+      document.documentElement.lang = (lang === 'ja') ? 'ja' : 'en';
+      filterEl.placeholder = LANG[lang].placeholder;
+      filterEl.setAttribute('aria-label', LANG[lang].aria);
+      noresultEl.textContent = LANG[lang].noresult;
+      langBtn.textContent = LANG[lang].btn;
+      // 見出しだけ付け替える（リンクは作り直さない）
+      linksEl.querySelectorAll('h2[data-cat]').forEach(h2 => {
+        h2.textContent = catLabel(h2.dataset.cat);
+      });
+    }
+    langBtn.addEventListener('click', () => {
+      lang = (lang === 'ja') ? 'en' : 'ja';
+      try { localStorage.setItem('weepme-lang', lang); } catch (e) {}
+      applyLang();
+    });
     const MIN_MS = 200, REFRESH_MIN_MS = 60000;
 
     let lastText = null;   // 前回受け取った l.json の中身（変わったときだけ描き直す）
@@ -269,7 +310,7 @@
         const grp = data.filter(l => l.c === cat).sort((a,b)=>a.n-b.n);
         if (!grp.length) return;
         const h2 = document.createElement('h2');
-        h2.textContent = CAT_LABEL[cat] || cat;
+        h2.textContent = catLabel(cat);
         h2.dataset.cat = cat;
         linksEl.appendChild(h2);
         grp.forEach(l => {
@@ -279,7 +320,8 @@
           a.className = 'link';
           a.target = '_top';
           a.rel = 'noopener noreferrer me';
-          a.dataset.search = [l.t, l.d, cat, CAT_LABEL[cat] || ''].join(' ').toLowerCase();
+          // 検索は表示言語によらず、日英どちらのカテゴリ名でも当たるようにする
+          a.dataset.search = [l.t, l.d, cat, LANG.ja.cats[cat] || '', LANG.en.cats[cat] || ''].join(' ').toLowerCase();
           const img = document.createElement('img');
           img.src = l.i;
           img.alt = '';
@@ -337,13 +379,15 @@
 
     // 読み込みは最初に1回だけ。あとはタブに戻ってきたとき、
     // 前の読み込みから60秒以上たっていたらだけ取り直す。
-    loadLinks();
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden && Date.now() - lastLoadAt >= REFRESH_MIN_MS) loadLinks();
     });
     window.addEventListener('focus', () => {
       if (Date.now() - lastLoadAt >= REFRESH_MIN_MS) loadLinks();
     });
+
+    applyLang();
+    loadLinks();
   </script>
 </body>
 </html>

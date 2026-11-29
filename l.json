@@ -1,7 +1,7 @@
 [
   {
     "u": "https://weep.jp/",
-    "i": "icons/weepjp.webp",
+    "i": "data:image/webp;base64,UklGRtQBAABXRUJQVlA4IMgBAADwCwCdASowADAAPv1srFGrJaQiqrVdUWAfiWwAyB1BPLvW7ccYD8k7wDnh9Mv3mwLds3oMrWDBIpVx14CTHWhkyB3NA+lWjKom/9uM05UuM4WV/AJDpIhiEP7fZ9xbNUHENrXyZffMAAD81ZFytKEHcio43dcMHnPi/XlJma9M7eo4YWxmUFVT7lAncVtPqUyasbKahX8+aA+HJY61dWW+PbZClRfmAQi7Gi9FsRIdUK1vjZ5tuEpCiQqvHUn2TttfymyQO3hU8HQ/0kMioRul0ggAyqTbPciSZy1ExZQRPXYzupfs7rdfK/T7v8yoO5gx7UCnFi33Hr3qy9d/2qDeeFnVGbILcMNMbxU56YBvPtBx4iMfxoU6ud9kAhCt/HJQskfP2+Qlp7jTAKwWr15IRa+wBOLXfK/tVG+lO6Y0HwZTzvStRTzeWcN5eZytZ679EWw080Z5kBw9eEb4TFRu/lPR1wFH49QIjAHHEPUQ1Yt+hfEXCJRrXvDi7Y2UMN/tM59VcrDtAf1RCiAugrRF+CTe/4zIhk7L5ftDJ9sNauo1W2SASlZx+Hi4dwgaOa1sR5v2v1TVqoWqZ430vWNb4l3hqkhcAAA=",
     "t": "#weepjp",
     "d": "weep...jp",
     "c": "websites",
@@ -9,7 +9,7 @@
   },
   {
     "u": "https://weep.fanbox.cc/",
-    "i": "icons/fanbox.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUAAAD68Yr////AZNofAAAA5UlEQVRIx62UyxbEIAhD0/z/R89mVB4pwjl1VWuuBAXxDAc+B4AZAAQCNz05A0j6EFAesIygBpAH34G9vseaSyCpSVLpn7/VrD5x8j0UciID1fbK0kWek77qA9HQ++LoAegBx64hSkCZKq+AIkR1xfbIm4DIu046ZgFIwJyODwFV1IDTRYurp1ZzxVyTwbWGPS0AYxenHUFtaQtWcjD/VQiEAzkfL4DSjQBXQeAAIC5vAkdjCtiK7+6P2f6ubdGFRH81Gv2thMoSaYWINdgDdlc0gVyBNSB7vgDsa9UDqtItH9we8APQ+Q4X0XZX9AAAAABJRU5ErkJggg==",
     "t": "fanbox",
     "d": "weep",
     "c": "blog",
@@ -17,7 +17,7 @@
   },
   {
     "u": "https://note.com/weep/",
-    "i": "icons/note.webp",
+    "i": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBgCdASowADAAP4Gyz182LamnI436wDAJbADFyAelfz12pQPddg+Bx1Gjf/2P+pux9NUpB596PmcMC0GbhkugAP7TEjGKP7IlqNp5TNatyuUwkxbwO1QYr+axi2IxflmzSjrcOYj3pnwwGRbQs+UY4xdBGnjuoEMCnBkkp/TGrlU5wYVQTcK4EGpAA25s/308L9OS+k624Ab3JdrvA4YLDxAAAA==",
     "t": "note",
     "d": "weep",
     "c": "blog",
@@ -25,7 +25,7 @@
   },
   {
     "u": "https://weep.blog/",
-    "i": "icons/tumblr-weep-blog.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAe0lEQVRYw+3ZQQpAIQhF0RbS0v8um8vfQRC+VwpXGscZqJiN+a1SZwBSgEIUgNygsAUgLSguBqAMKFmuyfYBSALydWpAWpCKeHQPIBPIl0yAruXQph2/SWpA9KEOIF/9M364QZvaZqauAOLl2hfEfqgviC1sXxB/HZXOD6+PRfRVPjk8AAAAAElFTkSuQmCC",
     "t": "tumblr",
     "d": "weep.blog",
     "c": "blog",
@@ -33,7 +33,7 @@
   },
   {
     "u": "https://www.shii.net/",
-    "i": "icons/tumblr-shii-net.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwBAMAAAClLOS0AAAAElBMVEVGRkb///8AAAD/jo7Q0NAAAACnOsU7AAAABnRSTlP//////wCzv6S/AAAAoklEQVQ4y62TQQ6EIAxFv4nsrUeYE0zCBTTpAdxw/6vML8iMTlwI9Ye0SR+hpRSkog0/m4VegEFAZesCG6TKWPCB+WVh2glcHhBjtJBIfHuBqu7ljnoqtxXQjaqr8HRdwH1knYA51trEYG/DHR7ARy3WosccrSDfvEzJRRPvA7osy1FnrhN8bz7hf3bbwd64kM4/qh2Ucg9RF6hz9gAAUnKCDw6/4evuPYX5AAAAAElFTkSuQmCC",
     "t": "tumblr",
     "d": "shii.net",
     "c": "blog",
@@ -41,7 +41,7 @@
   },
   {
     "u": "https://x.com/weepjp",
-    "i": "icons/x.webp",
+    "i": "data:image/webp;base64,UklGRkABAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSDIAAAABDzD/ERGCUSRJkTgEIAlpIA1JCCDIvb/7jej/BHSIE8qC+rShffNDN7SnBfVpQhmQAVZQOCDoAAAAkAcAnQEqMAAwAD/9/v9/v7o0MiOKA/A/iWcADCpTMfuv+2qQZ+LJDL4W9O9TnXxXXH3zYhGd6RzArvVpbyllxCO+GzAAAP6ch7mXV/uvo9mi9HyJL02Q39Ud0ElkL0ni5ZfIvRe/GYfsuNC3FVuFCgljbx2dYdmyXUc+X2Wil85aHlXD8Brj7F1AVLIIWkboz3AVh4JJxMC2YwIT3K8YFR2NAJKg1bkEdgi9Kd55upHrxn6TsfjkqzeumR/lysJ6fWP+KOYiQDxvCdEz+gX79rx+PD3xfmGv21fwKxRRL68srg54mYAAAA==",
     "t": "𝕏",
     "d": "weepjp",
     "c": "social",
@@ -49,7 +49,7 @@
   },
   {
     "u": "https://bsky.app/profile/weep.jp",
-    "i": "icons/bluesky.webp",
+    "i": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAAAwCQCdASowADAAPx2It1etKKSjo4wBoCOJbACdNABIBh7nHdtfuAN5u3l5GgrgJUD2rPZloIHOIPTeMRHpm55nrh0g3XuXUKlmAbadMeD+fBAAAP4MsTKsUBXYXxu9d1mh1F/8s/1F3lZGT2HnJ/8K1Eg92mti89TqVecYhMNdE2MDQO2WuwSUxDoe6X/8DCd0dKfdhHego7VrOHk+xM4winqxEu4WMgGpKBvy1475dZUsNpabdXNRjkNGUtcgDI2AB0BUs4bGPdoQfhgVVG7zf+RP6xxEBbXivi17jssxOlyh9HH1OAHsTuD+lOwC//VWe9MtQFSMZFxecsj33ClI3aReuBQutNgELnCkbIzPetqQYOHYX03Vzsjvo67Ah8FMiFhTQ7V3UAoiDg52p0k0q6lrkX8FKGga1qk89tBLLdngAAA=",
     "t": "Bluesky",
     "d": "weep.jp",
     "c": "social",
@@ -57,7 +57,7 @@
   },
   {
     "u": "https://fedibird.com/@weepjp",
-    "i": "icons/fedibird.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEX///+ZAJn///+EzmbqAAAAAXRSTlMAQObYZgAAAIpJREFUSMft1dEKgDAIBVCv///R0UM1TXOXtYjIpzQPKyIVOQJ5SBC4DrL9RABOAJwAOAGQggWmomsk2SZ8+95kswiotj02i4C24bIaaA2ChzHVBDhryhEorn/wNZD+Uy8H3WNjKpg8+NhRTM7uke0j7la9Ect9OS4eOEIuPmmnqE+kwZ2i/9Wj7gXk/ghXOGY05AAAAABJRU5ErkJggg==",
     "t": "Fedibird",
     "d": "weepjp",
     "c": "social",
@@ -65,7 +65,7 @@
   },
   {
     "u": "https://nightly.fedibird.com/@weep",
-    "i": "icons/fedibird-nightly.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAx0lEQVRYw+3ZSw6AMAgE0Llo73+MujV+2ilQIApxJ+JLVFIq+iwamu0xvh08KQwL/pQxC4GaRxNiNXcTwjUXEzJozqasINkLaJJ5uYoF8e1K09hYEN/NlX2fAnUuljI9QHyoQOIHRFYwAC2JySJy0NacAhWoQAUq0C6Q4cquQB8E+Q8eBbKdy/xG6QyUFKD7cjsM9DauBGw2jKe2ZZBYT46RQtC+kOyg/RiUwWSwLTytoAV1998Jc5C5yQAUZcL4dDqQnrX6lR3K2facQjhuWAAAAABJRU5ErkJggg==",
     "t": "Fedibird Nightly",
     "d": "weep",
     "c": "social",
@@ -73,7 +73,7 @@
   },
   {
     "u": "https://mixi.social/@weepjp",
-    "i": "icons/mixi2.webp",
+    "i": "data:image/webp;base64,UklGRuABAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSGMAAAABDzD/ERHCTSRJjlSnfsyDsFAW2q33tB7KQVjzdBszrwlE9H8C+PrVAEUdUINFNhuHbElIduQiJU1F/hHML9Vgeel46XrpH+/SJHUvXELKV3bL6AApBWNgwKUOOASwJFfNfRgAVlA4IFYBAABwCQCdASowADAAP2Wax1uzKigkJzgNsmAsiWwAsR69gQyIqzoxssk7yu6Lg4WwQ8vH09DUHiW7Xv1P/Prf+/uZfvoKxZA4nwZQGuhj5N4B0x9/WAAA/uQX8Mmfm27je8ptFEMA7cf/8lP4z8mvo5uxRH0+gDConbuGzixBP8znLVUdJtNi0HSo9fykWl4v4MugxfCYlbu3ror4vuKLE6qbxH/UiB0u8JxCAz5HdRY6SU5y+YPnSVaTzFePDsCxQlJ71UOepMDLL3H23q4zA1Gea5w6xjII1VycV7wfRsMo66xHLqW6iDs2yRhLOS7kZUihvBHtJiuEGp85kbdSfo0uwL3dM9T+Bm+ZfU670dNUGLvGvXnvwfP/jY/Z3QgsSj3lTBg/LFO1bNCZZdIYuk935rSFVhYH0Y/ZyoQN1h3Cpi+BtVHDH/rpXD+hpLLaleLrmz0w2AA=",
     "t": "mixi2",
     "d": "weepjp",
     "c": "social",
@@ -81,7 +81,7 @@
   },
   {
     "u": "https://taittsuu.com/users/weep",
-    "i": "icons/taittsu.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAdklEQVR4AWP4jwcQI/nmFQp4gyx5xTcSBfheQZI8FZmCAiJPIessrkYBxcg6b0+ZjQKm3EaRnIkCSJZcDQQ4JKc8BjEfT8EqOekDiPlhEvUlRyVn/odL9n9Hknzc2d8/8xWY+b0fCG6jJM0PH0BmQmQRTPJTPAA9xJD6hxXJhAAAAABJRU5ErkJggg==",
     "t": "タイッツー",
     "d": "weep",
     "c": "social",
@@ -89,7 +89,7 @@
   },
   {
     "u": "https://www.threads.com/@weepjp",
-    "i": "icons/threads.webp",
+    "i": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSIoAAAABd6AmAJA2zYYL3AW8zGFEBIS3n/ft05GQ4bTWtqd5KQMwBRqJRLIBqg+Aw9Zkiur7CEyQExcb2csaPLFREf0XCBA0ECF51fo44iyyJDnTz3fUS2hIxesLHFw51y+yNIIXY7AnX6h/psQ3Sv2grJ6Uw5ty+h/Ce+F98R55v7x3/gf+E/yfH36F/yZWUDgguAAAALAHAJ0BKjAAMAA/vdzlbT41LimjiQPAN4lpAA6NaV6zoPIiTqovR7lDIddRHpFqR+G2EIwe+WNnmfe4Dp0aJPjY4VuJeAAA/uiyEOjQGeb0VjWcPVU4fPgZ8r9Ghg+gOYf3htI0LciQammxwbFw3QKh29bGxJILV++qClIBqXjCFW+RPwpYuG1bVYps6h9s4PxSmb3ltxxNJXsfpAdLyGOXxzyv+erX6IEEbPXGH0oqVg/eumAAAAA=",
     "t": "Threads",
     "d": "weepjp",
     "c": "social",
@@ -97,7 +97,7 @@
   },
   {
     "u": "https://misskey.io/@weepjp",
-    "i": "icons/misskey-io.webp",
+    "i": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAADwBwCdASowADAAP63M12Q8MyqmqqqrgDWJZQAFEB7iXp7BZC4V3ri6v8dwq748EPJ/Z7HgA8dNtieeo/Dyminr3i6oETmxQ4AA/u/6Ze4oEZsOPkfHELXS41Y5+exLnxfd9qa7ezZnE5zdhmiWyuPGGLSv/AuZ4web0WOgg1tIQDkT3xQQ9MuCUi5sAABr6WJQkNIvnAga5TSRdSrvWXos2vmON8lZnm6wA4NreWJJfAbOrwalDuUWXJkDGm4X2J3oG1sgsRefwSulKKseE0yCPNt76DtcI1LMRtwy9SYQ8kAxfFzBrAAA",
     "t": "Misskey.io",
     "d": "weepjp",
     "c": "social",
@@ -105,7 +105,7 @@
   },
   {
     "u": "https://nico.ms/user/4597470",
-    "i": "icons/niconico.webp",
+    "i": "data:image/webp;base64,UklGRsYBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSHMBAAABkGzbtmk769m2uV/Rto3Ytm3bdkpm1ckH2MZ5tm3P4Nx99zupphARE0DcPhceTNAiNXWnPjjnQaK19w+gYpomn/asSgxt0xSlfxVA1RwdHt3FdQAu6IqinAoA9Sv0VRmsbQJQnEXCtcYVA2jdYiRnvKMVQN5oLXGkkfkDQOchs78sD3cA+JShQcMa/xlA/wkzIqszPQDex9FwR74eAvrOWtld7AUGn4aRQA2XiBje6NW1APpv3ekHULU6KoY3wvEvg7mvGlu4m3vB2d/C3/Bqhi5pzm+CgptnaLi/hKKf2sVXK6ssKK1OWTUJikv630R1fESFsop8bZ4o664FZRQpKS+NSDPu6gcpLy8vr0VuqFLKUylVDsk15+Xl5UnvL8VqEhEZODLGmPfSZplncd5MpXfCa5maBd6MMeZkQPx6u3oBfI8h7sQCAB2b9Eis+cUhVI8jNSc3ov+0OYl2vC4t1VFHe0X+FUcSb870SG1dZkn/NgBWUDggLAAAADADAJ0BKjAAMAA//f7/f7+7tzInKAPwP4lpAAA1zLBt2QAA/uIPF7d6AAAA",
     "t": "niconico",
     "d": "user/4597470",
     "c": "visual",
@@ -113,7 +113,7 @@
   },
   {
     "u": "https://www.pixiv.net/users/918181",
-    "i": "icons/pixiv.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwAgMAAAAqbBEUAAAACVBMVEUBlvoAAAD///+9RwNwAAAAAnRSTlP/AOW3MEoAAABySURBVHjatdKxDcMwDETRHwNpPIqmyAhpvA9HIVIRN2XgQiINWIUK/+41EggcB6ODb+LNJ/G64tkamxImxcBPknVIkldEhQaCAqfJOow9AZv8DgEs4P61yadBS5xN7/EKq6AjmjwBLGJ3lpov5DqkOrE/LspJPROXYAQAAAAASUVORK5CYII=",
     "t": "pixiv",
     "d": "918181",
     "c": "visual",
@@ -121,7 +121,7 @@
   },
   {
     "u": "https://piapro.jp/weep",
-    "i": "icons/piapro.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEXrOIInksr////agCxrAAAAAnRSTlP/AOW3MEoAAAB7SURBVHja5dYxCsAgEAXR+f/+hw6kCkRkp5AUmVL3VRYuScKwJCFBlBBUHrCudwzro+G4IG1rSOtE60TrRDWQos8AAzZHsL2cARiJ5Y0H/BH0DJAv/ToagL7iNEACTgMcAAdQgE2boa8BEuAAOIAD8qfuoU3ALyd2/bkA1wgFzbc4cygAAAAASUVORK5CYII=",
     "t": "piapro",
     "d": "weep",
     "c": "visual",
@@ -129,7 +129,7 @@
   },
   {
     "u": "https://space.bilibili.com/924278",
-    "i": "icons/bilibili.webp",
+    "i": "data:image/webp;base64,UklGRroBAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSFYAAAABDzD/ERGCbW3tSV6ClSxga1CRxbDRGCUjULpHOuqI/gsJCJJqBm4zqKCGBjqjTuhhF4OCORhLmBKdMlyvQn8k80e5fyiT86O/fkfzhvuPecy8Z57EL1ZQOCA+AQAAkAkAnQEqMAAwAD9NlMBVMKqnIycu2hApiWwAuGnA135LBj3qdW71V7Z3cW/6K+WSI9NjkAJV6Edoov5w08wrfhGbszQ79n/iFnAhalkPrTGsP630AAD+78JAQQdrFQ49b35di2KPEpK+Uy8vc+cHzNU1bz9/PaKq0G6bgcUxbR+yGXkPZ3IyZ24wS6rUfso4o/GPavnfiPrWXVpu8mvgzqK+OMv77fJHJI9BdQIvFZ5D60b/bpBTgZ3hBjzGSp02LiKI9uoY1wCNYY/u35XXFcEEn9163Ff4say6wlzXzxsJcTFTqJP+nA1xPpQlCoQ0EOGAvjoGt/bgFo4/dCCAYDVbzuAFjwgHRdZjGpfaAlTk4qCCCk/EhTCZO5FhnFJ3YSUTx0D4NBj79+SdhjJNf85FY9zUMGaya7t+AAAA",
     "t": "哔哩哔哩",
     "d": "bilibili.com",
     "c": "visual",
@@ -137,7 +137,7 @@
   },
   {
     "u": "https://youtube.com/weepjp",
-    "i": "icons/youtube-weepjp.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAkUlEQVRo3u3ZywrAIAxEUf//p1O6EEoX0oImmeQKWQkyBxFfw8yGckmHBwAAAIDsgLs7Q/0GZAn+AaIRfAEpBFAJ/0IUAaiFfyAA1APMYaUBs8kDTiNcACchroATCHfAbkQIYCciDLALwQy0WwPsA+zEXc5C3AcAqAF4VskAUEJY2bfR7BBr8z8gVAAAAAAQWxfiWOk+QNEDuwAAAABJRU5ErkJggg==",
     "t": "YouTube",
     "d": "weepjp",
     "c": "visual",
@@ -145,7 +145,7 @@
   },
   {
     "u": "https://youtube.com/xweep",
-    "i": "icons/youtube-xweep.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAATlBMVEUABgAAAAQAAAMAAAADBwoDAwgEAAcJAAELAQULAAAOExMPEBQQAAMTERsTDxgYGSIZAAAhHSUjHB5ydnru6uvz7/f///X/9///Tkr//f9bkL3QAAAAqklEQVRIx83UQQ6DIBAFUFAQBAQUlPb+F+2kpITExrLp4F9MPpG3AKPkeIcQklIyxhy/QnCBEOI+IITAGIOZO6U092ma9n1flgUfQDjnuazrCpustdCHYYDunOsCpJS5bNsWY1RKQR/HEYDWui+AC/Xelyue5zl3fNAYNPBoCCaAxfOT8rjutUED5x1fcRdQZjlSPbuDWt4NXL3p/4OLY+CDxq8UB9zsv/QC1G7E4VtPyDIAAAAASUVORK5CYII=",
     "t": "YouTube",
     "d": "xweep",
     "c": "visual",
@@ -153,7 +153,7 @@
   },
   {
     "u": "https://www.instagram.com/weepjp",
-    "i": "icons/instagram.webp",
+    "i": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAADQBgCdASowADAAP1mQwFiyKacjsdzN+kArCWoAt+vIBf/0/tiLv/O+3yydBMh5d8eBLz9ILx8sK3mZD93EDAAA+daF7RR/TUsNWBf1KuDIQj86UHcjcJi8zgrQZrKHVYlqjul1wRmDsN6SS5EnAoZ4434UWaX7yxT+Vy1q4s99RC8dHzp4FZ5YLAuR+2cNSquzAJyhpQP1fR0nDUnxDe7Kk/4vd1NAgIuam0opspZxe+VOAB7KmzQe0QuOYTuH/fbtERUN5tYaJQNohrB0WWnnNrTrfXE650T1TQW9TVQWB9+LbUAAAA==",
     "t": "Instagram",
     "d": "weepjp",
     "c": "visual",
@@ -161,7 +161,7 @@
   },
   {
     "u": "https://flickr.com/photos/weepjp/",
-    "i": "icons/flickr.webp",
+    "i": "data:image/webp;base64,UklGRmoCAABXRUJQVlA4IF4CAAAwDQCdASowADAAPu1gq06ppSQiMdZqATAdiWQAxms2ybdrOBX0AbZXn2fRjpgHSk/5l9amO1n0YuqYbk+NbLKMd5O8Kf9BU8SMtuToBDUWRB2Xy/hzN8b6GvKQqMhnyDkC8Z+gckYMzzQPrbXkRVj6VIAA/v35RyhTMbO7o1k7Vj9L+riQLnHiN35BJAnfmCB+MSotMQbyyLtMPr99S+NpaUFiRxpq/YF3g4OzzhvtpFwvWrTV4D2fVo6CxSvBszA+0lznXUiGv/uIx7x/9GVScwXDcjVb9zSRysTBu+8UqVleL5YduiQCFZF0K7DWiZ3x5ANBXjLtjyvLU784AFdfmOapHkgsTforgfYt1WgnWwSUnRT/HlxUD9RAbK5iWgJx/AxGNYIpSQRrlBWLuTAJcmJMXUMPS0X2X1n9pV4K3u0eCjK9BmyzrsNYM7IXtFcM2Ti9iFoJuDyBMVecJCwfszIxgEWIgIoKT9thta1udg+hCEyLheLuF5Go92WODWU9zb+Ni1/4WMdxe/5aSNJXPRSNJ+thRdvAYbtU8UM4ltLx7zBu5BaP3SF2OmDdQsGfqRCJbtXVkq1NYk+fESe8GVuILImOrYI18+pVdwzFk2SdgDZtGfA4O2XGQarRJlIds+/cXM5pTW1PLMbpoIUhZl6BdmIyS4+eFK3VyRATkMzSZui/XMWhLrpp7OGYVArxpEDe7M7TjK5I8DHawFRZ//iMqg473+P0ffEwvpC4aZNJVyEKCxPnf2ERo28hIldKlr8gRLkl2Tup5k2bx2j7I33jDIAvCTADjAAAAAA=",
     "t": "Flickr",
     "d": "weepjp",
     "c": "visual",
@@ -169,7 +169,7 @@
   },
   {
     "u": "https://soundcloud.com/weepjp",
-    "i": "icons/soundcloud.webp",
+    "i": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAACQBgCdASowADAAPpFCl0klpCGhKrqqqLASCWYAzP+9+gfir+KrPxxa5u+aIlKjt+Z7hnQRHxgmKj1IUpQAAP7Ogv/7O4Pc1/mf//3BtsFPfpQLe33CR81qvhwUfVjEIuQW5z/8+fT1brB6vnJ4t/P6H7YkV+NGs7dg5j6jiwj9qpj9N3p5WZztWhB1eW91IValQwmiaRICfLMQQBxv33SOnx7v9NW7bPrHuYbkCaRVFvDOifBjeOO2UIOYOtkzbmfz0Wfdby6vrzsK96dCcLELloPv5EIGKF90ZXWfy8PMTvxRkY4DD5vRdlpP1+0mwRSjWI5Dh5WAAA==",
     "t": "SoundCloud",
     "d": "weepjp",
     "c": "audio",
@@ -177,7 +177,7 @@
   },
   {
     "u": "https://open.spotify.com/user/orhzboufo4zlu317hzew0ywvf",
-    "i": "icons/spotify.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAA4klEQVRYw83YyRHDIAwFUFWS1tJzKsotk4MHoeUvjK8aPwMSwhHj8fq8f09Ixr/g/Lg44Kw2BSLb0uyYdjUjE4LSZ6E1NRNHUzB5gZia3MTXnEwqTQdEqBpX8cyTJ4/hH88C0O2CNNZr/gGnl57nEFf0yiB0YitBj6wRaDHJkz0EbfA6s8hpzu1Ahb1xuWRb2X4VTm508hB5tmvqUOF8Xb9JTefSpw7lkcwiVNto0OQqdLGc5Hr+DHTOu4BGxd0OFG5Xab4JW2dRoHD7YSVpAZQsXjvM0CyyAjGMKM07jWTsCr5bEB36CZiTNwAAAABJRU5ErkJggg==",
     "t": "Spotify",
     "d": "weepjp",
     "c": "audio",
@@ -185,7 +185,7 @@
   },
   {
     "u": "https://suno.com/@weepjp",
-    "i": "icons/suno.webp",
+    "i": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAADQBgCdASowADAAPwFuq1ErJiOnKqqpYCAJbACsM0wEV8hf8BCGNtHgQBQPd9Ui5O4dObWuSw2F2NYCaxshN0AA/ut/tTxqkBtf/Rh/nf6MP4on/VaYNhdUu8VyUpI2DwhosuaaGkcPAdw7vrf8JrlBrZ4w7CxnrD4Wbi7tQ6nmbfwRtxKrXC9CM04wUt6yhhD0RPFs2RgK213c/UVxeDQ7pOfamTmQI0GNl268vuu0hVq9NSJw4TgcgIC3dSTJfgayhuTSxt1KnvhCUn9V2f8wE0IjKfXUwBYW3VazTNnckXbHEjpYaq9wIcHQRJiHTB5j/hbZg1WhU9Z1mGyzdTdwvGTiaPqAAAA=",
     "t": "Suno",
     "d": "weepjp",
     "c": "audio",
@@ -193,7 +193,7 @@
   },
   {
     "u": "https://weep.red/miku/",
-    "i": "icons/kowaiyumemitene.png",
+    "i": "data:image/png;base64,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",
     "t": "ｺﾜｲﾕﾒﾐﾃﾈ",
     "d": "weep.red",
     "c": "audio",
@@ -201,7 +201,7 @@
   },
   {
     "u": "https://www.alphapolis.co.jp/author/detail/895620049",
-    "i": "icons/alphapolis.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAkFBMVEUAAP8AAAD4zwP4zgT4zQT4zAT4ywX4ygX4yQX4yQb4xwb4yAb4xgb4xgf4xQf4wwf4xAf4wwj4wgj4wQn4wQj4vwn4wAn4vgr4vgn4vQr4vAr4uwv4uwr4ugv4uQv4uAz4twz4tgz4tQ34tA34sw34sg74sQ74sA/4sA74rw/4rg/4rRD4rQ/4rBD4qxD4qxFYg2BZAAAAAXRSTlMAQObYZgAAAY9JREFUeNrFz9ly1EAQRNFMDDaYbcwOw76vnv//O0qhbl0p2io5ph98Xia7rMwIa+4WcgJOMJdv4Paak1US7hxHk9N11xk4y5ympMHdzFlKg3s9FM5T93OSHuTOc5Ie9pEebbIHEQA93rDbudoButhgXAB6krMH5Zcz9DTlwbPBGFp6nnJ4MSIGaLO/yC29TDi8mvCa0+t1Dos3T+jNOofFmye0X+Ww37+FQ4nQuzUeLC8coPcBNtHlAS7QhzmHJoIT9HHGoc3gBH2acWgjuEGf4TBFMjhCX+CwiGivNenrxKFm4tUDnqK+TRyWEdzLz/SFvlcO5BLB3YEP9KOyTST/nDPqSb8KhyaG2IArTvpdOMwj4GJ+05/CdhvD34mLIUP/Rg5tDKwO6jZ0OXIgXoLRMG1Dh5HtmkqEKz6Dli0iqG8NkGDq1x9YaW8OEJp6PkCRXzftZIAFUO8aOCAZqJJyPoC0uz3A329wwNsDIR849P4Lhw3tgA49+gfUPRBufkCd/f6B0FHvHMDRdRxZ/w93cLJaxyvruQAAAABJRU5ErkJggg==",
     "t": "アルファポリス",
     "d": "weep",
     "c": "text",
@@ -209,7 +209,7 @@
   },
   {
     "u": "https://mypage.syosetu.com/2895458/",
-    "i": "icons/syosetu.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAD1BMVEX/////AACU3egauM4BqsSAR0D6AAAAAnRSTlP/AOW3MEoAAAC6SURBVHja7dbRCoMwEETRyez9/28u2MYEjTH7ILTQeVFkDhLYwKqUUrSYrVvrq0RFqeSBlAW/FrZkQETE8yDTJyK+7wgsAI6AOwDsL7yfcxCfgm1XuvIDYXv/NgUd5VZA0A69g5iArt8swaR/BiLgAigFQCkAaoEeADd9uS8t9GUb6xh3lKPHnowCnKcbjQPD/jWQGPU1Aq51WLyfNlBV8kID57FNENBCaAYtBrxF/9Q8vgnkl5Ps+vMCDp8D9Ygma0kAAAAASUVORK5CYII=",
     "t": "小説家になろう",
     "d": "weep",
     "c": "text",
@@ -217,7 +217,7 @@
   },
   {
     "u": "https://kakuyomu.jp/users/weep",
-    "i": "icons/kakuyomu.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwAgMAAAAqbBEUAAAACVBMVEUnksr/AAD///+EQfg9AAAAAnRSTlP/AOW3MEoAAAA6SURBVCjPYwhlgINQhgAEh5XBAcFhROWQB1atWkUhp4GBeA7TquHCgQDiOFqrKOSQBHCnEJSEhJzEAADpN1GgH9EQAAAAAElFTkSuQmCC",
     "t": "カクヨム",
     "d": "weep",
     "c": "text",
@@ -225,7 +225,7 @@
   },
   {
     "u": "https://github.com/weepjp",
-    "i": "icons/github.png",
+    "i": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUnksr///8AAACQnh9SAAAAAXRSTlMAQObYZgAAAKBJREFUeNrN1VEKhDAMRdHk7n/RA0NQ8LVJ0xnR+yPIOx9KofaXIOqMFxGj8nmHQEuQ19yrgJ6AnmAtAe6Odr6V/TediyDyeUR7gAbgN0C9R/e1KPbR/cAV+F2A94FFwQMgF+yDjeNtlAIBKYELsBgODejemAsEiEiBRRwiB3Z07uJRAVv8Q7UoriAla5fcEJiWAhuVAJs0ORqWJN99nX8A3FwK9B5WDjgAAAAASUVORK5CYII=",
     "t": "GitHub",
     "d": "weepjp",
     "c": "dev",
@@ -233,7 +233,7 @@
   },
   {
     "u": "https://weep.site/",
-    "i": "icons/weep-site.webp",
+    "i": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABQBwCdASowADAAP8HK2mY/MawnNVqtU+A4CWwAx+cugH5mzflcXxn21q4SqUeoTtBoVnSWsrPGHSpLxyBV8SnM3xgAANYDdybXi1rma0mx0qcSW06jQWYeTNUwaeMRzVIC/FxdIkwIFiKvtIKWGklClVD3uJlzyOn1QdG4pBAQ/TgLixHB22xGNfMmsmIaijbkl/aKNtTZZCP7mxYBeHbkYLfii2ntbFWJtKzxnPnXsTON891rItRuoBjEIQzj9a7AavBQkAThABnaCQ30Lniw49CXMZCQAAA=",
     "t": "weep.site",
     "d": "weep.site",
     "c": "dev",
