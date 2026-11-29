@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" translate="no">
 <head>
   <meta charset="UTF-8" />
+  <meta name="google" content="notranslate" />
   <title>weep.me</title>
   <meta name="description" content="weepjp の居場所リンク集。自サイトと各種アカウントへの案内ページです。" />
   <meta name="theme-color" content="#ddeecc" />
@@ -238,11 +239,9 @@
   </footer>
 
   <script>
-    const VERSION = 'ver.202611300131';
+    const VERSION = 'ver.202611300248';
     document.getElementById('version').textContent = VERSION;
 
-    // 言語設定（#TickerMaker の編集ページと同じ、辞書で日英切り替え方式）
-    // カテゴリキーは l.json のまま、表示だけ辞書で切り替える
     const LANG = {
       ja: {
         cats: { websites:'サイト', blog:'ブログ', social:'ソーシャル', visual:'ビジュアル', sound:'サウンド', text:'ラノベ', dev:'開発' },
@@ -263,7 +262,7 @@
     try {
       lang = localStorage.getItem('weepme-lang') ||
         (((navigator.language || 'ja').startsWith('en')) ? 'en' : 'ja');
-    } catch (e) { /* 保存できない環境では日本語のまま */ }
+    } catch (e) {}
     if (!LANG[lang]) lang = 'ja';
     const catLabel = cat => LANG[lang].cats[cat] || cat;
 
@@ -278,11 +277,9 @@
       filterEl.placeholder = LANG[lang].placeholder;
       filterEl.setAttribute('aria-label', LANG[lang].aria);
       noresultEl.textContent = LANG[lang].noresult;
-      // 選択中の言語に枠がつく
       langOpts.forEach(btn => {
         btn.setAttribute('aria-pressed', btn.dataset.lang === lang ? 'true' : 'false');
       });
-      // 見出しだけ付け替える（リンクは作り直さない）
       linksEl.querySelectorAll('h2[data-cat]').forEach(h2 => {
         h2.textContent = catLabel(h2.dataset.cat);
       });
@@ -297,7 +294,7 @@
     });
     const MIN_MS = 200, REFRESH_MIN_MS = 60000;
 
-    let lastText = null;   // 前回受け取った l.json の中身（変わったときだけ描き直す）
+    let lastText = null;
     let lastLoadAt = 0;
     let currentData = null;
 
@@ -308,7 +305,7 @@
         const res = await fetch('l.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error(res.statusText);
         const text = await res.text();
-        if (text === lastText) return; // 変化なしなら描き直さない
+        if (text === lastText) return;
         const data = JSON.parse(text);
         const elapsed = Date.now() - start;
         setTimeout(() => {
@@ -317,7 +314,6 @@
           render(data);
         }, Math.max(0, MIN_MS - elapsed));
       } catch (err) {
-        // 最初の読み込みで失敗したときだけエラーを出す（更新の失敗は今の表示を守る）
         if (lastText === null) {
           const elapsed = Date.now() - start;
           setTimeout(() => renderError(err), Math.max(0, MIN_MS - elapsed));
@@ -344,7 +340,6 @@
           a.className = 'link';
           a.target = '_top';
           a.rel = 'noopener noreferrer me';
-          // 検索は表示言語によらず、日英どちらのカテゴリ名でも当たるようにする
           a.dataset.search = [l.t, l.d, cat, LANG.ja.cats[cat] || '', LANG.en.cats[cat] || ''].join(' ').toLowerCase();
           const img = document.createElement('img');
           img.src = l.i;
@@ -401,8 +396,6 @@
       statusEl.style.display = '';
     }
 
-    // 読み込みは最初に1回だけ。あとはタブに戻ってきたとき、
-    // 前の読み込みから60秒以上たっていたらだけ取り直す。
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden && Date.now() - lastLoadAt >= REFRESH_MIN_MS) loadLinks();
     });
