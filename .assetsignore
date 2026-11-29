@@ -1,0 +1,7 @@
+# Cloudflare の配信から外すもの（ファイル自体はリポジトリに残す）
+index_2024.html
+404_2024.html
+readme.md
+wrangler.jsonc
+.gitignore
+.assetsignore

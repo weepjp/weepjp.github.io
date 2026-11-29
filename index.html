@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <title>weep.me</title>
+  <meta name="description" content="weepjp の居場所リンク集。自サイトと各種アカウントへの案内ページです。" />
+  <meta name="theme-color" content="#ddeecc" />
 
   <meta property="og:title" content="weep.me" />
   <meta property="og:description" content="weepjp account links" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://weep.me/" />
-  <meta property="og:image" content="https://weep.me/og.png?20260627145500" />
+  <meta property="og:image" content="https://weep.me/og.png?20261130003000" />
   <meta property="og:image:type" content="image/png"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
   <meta property="og:site_name" content="weep.me" />
   <meta property="og:locale" content="ja_JP" />
-  
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@weepjp">
@@ -22,20 +24,21 @@
   <meta name="twitter:url" content="https://weep.me/">
   <meta name="twitter:title" content="weep.me">
   <meta name="twitter:description" content="weepjp account links">
-  <meta name="twitter:image" content="https://weep.me/og.png?20260627145500" />
+  <meta name="twitter:image" content="https://weep.me/og.png?20261130003000" />
 
+  <link rel="canonical" href="https://weep.me/" />
   <link href="https://weep.me/" rel="start" title="Home" />
-  <link href="https://weep.me/favicon.ico?20260627145500" rel="icon" type="image/x-icon" />
-  <link href="https://weep.me/favicon.ico?20260627145500" rel="shortcut icon" type="image/x-icon" />
+  <link href="https://weep.me/favicon.ico?20261130003000" rel="icon" type="image/x-icon" />
+  <link href="https://weep.me/favicon.ico?20261130003000" rel="shortcut icon" type="image/x-icon" />
 
   <style>
     * { margin:0; padding:0; box-sizing:border-box; }
     body {
-      font-family:Arial,sans-serif;
+      font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",YuGothic,"Noto Sans JP",Arial,sans-serif;
       background:#dec;
       color:#111;
       padding-top:48px;
-      padding-bottom:48px;
+      padding-bottom:96px;
       min-height:100vh;
       position:relative;
     }
@@ -45,15 +48,14 @@
       z-index:100; text-align:center;
     }
     header { top:0; height:48px; border-bottom:1px solid #cdcdfe; }
-    footer { bottom:0; height:62px; border-top:1px solid #cdcdfe; }
+    footer { bottom:0; border-top:1px solid #cdcdfe; padding:6px 0 8px; }
     header h1 { font-size:1.2rem; padding:12px 0; color:#333; }
-    footer small { font-size:0.8rem; color:#555; line-height:48px; }
+    footer small { font-size:0.8rem; color:#555; line-height:1.6; }
     footer a     { color:#111; text-decoration:underline; }
     #version {
       font-size: 0.8rem;
       color: #888;
-      margin-top: -10px;
-      line-height: 1.5;
+      line-height: 1.4;
     }
 
     main {
@@ -73,9 +75,34 @@
       .box { padding: 16px 16px; }
     }
     @media (max-width: 600px) {
-      .box { padding: 12px 8vw; }
+      .box { padding: 12px 8vw; margin:16px; }
     }
-    
+
+    .search {
+      margin: 8px 0 4px;
+    }
+    .search input {
+      width:100%;
+      font:inherit;
+      font-size:0.95rem;
+      padding:10px 12px;
+      border:2px solid #cdcdfe;
+      border-radius:6px;
+      background:#fff;
+      color:#111;
+    }
+    .search input:focus-visible {
+      outline:3px solid #7a7ae0;
+      outline-offset:1px;
+    }
+    .noresult {
+      display:none;
+      text-align:center;
+      color:#555;
+      padding:16px 0 8px;
+      font-size:0.95rem;
+    }
+
     .container {
       display:grid;
       grid-template-columns: repeat(2, 1fr);
@@ -117,8 +144,12 @@
       filter:grayscale(100%);
       animation:gkbr 0.1s infinite;
     }
+    .link:focus-visible {
+      outline:3px solid #7a7ae0;
+      outline-offset:2px;
+      border-radius:6px;
+    }
     .message {
-      grid-column:1 / -1;
       display:flex; flex-direction:column;
       justify-content:center; align-items:center;
       padding:12px; border-radius:6px;
@@ -133,6 +164,7 @@
       border:none; border-radius:4px;
       background:#c00; color:#fff;
       font-size:0.85rem; cursor:pointer;
+      font:inherit;
     }
     @keyframes bounceFadeIn {
       0%   { opacity:0; transform:scale(0.8); }
@@ -146,6 +178,10 @@
       75%  { transform:translate(2px,0) rotateZ(-1deg); }
       100% { transform:translate(0,0) rotateZ(0deg); }
     }
+    @media (prefers-reduced-motion: reduce) {
+      .link:hover, .link:active { animation:none; }
+      .message { animation:none; opacity:1; }
+    }
   </style>
 </head>
 <body>
@@ -158,78 +194,156 @@
       <div class="message loading" id="status">
         <div>Now loading…</div>
       </div>
+      <div class="search">
+        <input type="search" id="filter" placeholder="リンクを絞り込み（例: pixiv、音、weep）" aria-label="リンクを絞り込み">
+      </div>
       <div class="container" id="links"></div>
+      <div class="noresult" id="noresult">見つかりませんでした。</div>
     </div>
-  <main>
+  </main>
 
   <footer>
     <small>
       © 2018–2026
-      <a href="https://weep.jp/" target="_blank">weepjp</a>
-      (<a href="https://github.com/weepjp/weepjp.github.io" target="_blank">src</a>)
+      <a href="https://weep.jp/" target="_top" rel="noopener noreferrer">weepjp</a>
+      (<a href="https://github.com/weepjp/weepjp.github.io" target="_top" rel="noopener noreferrer">src</a>)
     </small>
     <div id="version"></div>
   </footer>
 
   <script>
-    //
-    const VERSION = 'ver.202607042020';
-    document.addEventListener('DOMContentLoaded', function () {
-      document.getElementById('version').textContent = VERSION;
-    });
+    const VERSION = 'ver.202611300054';
+    document.getElementById('version').textContent = VERSION;
 
-    //
+    // カテゴリキーは l.json のまま、表示だけ日本語にする
+    const CAT_LABEL = {
+      websites: 'サイト',
+      blog: 'ブログ',
+      social: 'ソーシャル',
+      visual: 'ビジュアル',
+      audio: 'サウンド',
+      text: 'ラノベ',
+      dev: '開発'
+    };
+
     const linksEl  = document.getElementById('links');
     const statusEl = document.getElementById('status');
-    const MIN_MS   = 200, INTERVAL = 1000;
+    const filterEl = document.getElementById('filter');
+    const noresultEl = document.getElementById('noresult');
+    const MIN_MS = 200, REFRESH_MIN_MS = 60000;
+
+    let lastText = null;   // 前回受け取った l.json の中身（変わったときだけ描き直す）
+    let lastLoadAt = 0;
+    let currentData = null;
 
     async function loadLinks() {
       const start = Date.now();
+      lastLoadAt = start;
       try {
-        const res = await fetch(`l.json?t=${Date.now()}`);
+        const res = await fetch('l.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error(res.statusText);
-        const data = await res.json();
+        const text = await res.text();
+        if (text === lastText) return; // 変化なしなら描き直さない
+        const data = JSON.parse(text);
         const elapsed = Date.now() - start;
-        setTimeout(() => render(data), Math.max(0, MIN_MS - elapsed));
+        setTimeout(() => {
+          lastText = text;
+          currentData = data;
+          render(data);
+        }, Math.max(0, MIN_MS - elapsed));
       } catch (err) {
-        const elapsed = Date.now() - start;
-        setTimeout(() => renderError(err), Math.max(0, MIN_MS - elapsed));
+        // 最初の読み込みで失敗したときだけエラーを出す（更新の失敗は今の表示を守る）
+        if (lastText === null) {
+          const elapsed = Date.now() - start;
+          setTimeout(() => renderError(err), Math.max(0, MIN_MS - elapsed));
+        }
       }
     }
 
     function render(data) {
       statusEl.style.display = 'none';
-      linksEl.innerHTML = '';
+      linksEl.textContent = '';
       const cats = [];
       data.forEach(i => { if (!cats.includes(i.c)) cats.push(i.c); });
       cats.forEach(cat => {
         const grp = data.filter(l => l.c === cat).sort((a,b)=>a.n-b.n);
         if (!grp.length) return;
-        const h2 = document.createElement('h2'); h2.textContent = cat;
+        const h2 = document.createElement('h2');
+        h2.textContent = CAT_LABEL[cat] || cat;
+        h2.dataset.cat = cat;
         linksEl.appendChild(h2);
         grp.forEach(l => {
+          if (!/^https:\/\//.test(l.u)) return;
           const a = document.createElement('a');
-          a.href=l.u; a.className='link'; a.target='_blank'; a.title=l.t;
-          a.rel='noopener noreferrer me';
-          a.innerHTML=`
-            <img src="${l.i}" alt="${l.t}">
-            <div class="title">${l.t}</div>
-            <div class="subtitle">${l.d}</div>`;
+          a.href = l.u;
+          a.className = 'link';
+          a.target = '_top';
+          a.rel = 'noopener noreferrer me';
+          a.dataset.search = [l.t, l.d, cat, CAT_LABEL[cat] || ''].join(' ').toLowerCase();
+          const img = document.createElement('img');
+          img.src = l.i;
+          img.alt = '';
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.width = 48; img.height = 48;
+          const title = document.createElement('div');
+          title.className = 'title';
+          title.textContent = l.t;
+          const subtitle = document.createElement('div');
+          subtitle.className = 'subtitle';
+          subtitle.textContent = l.d;
+          a.append(img, title, subtitle);
           linksEl.appendChild(a);
         });
       });
+      applyFilter();
     }
+
+    function applyFilter() {
+      const q = filterEl.value.trim().toLowerCase();
+      let visibleTotal = 0;
+      let currentH2 = null;
+      let sectionVisible = 0;
+      const flush = () => {
+        if (currentH2) currentH2.style.display = sectionVisible ? '' : 'none';
+      };
+      Array.from(linksEl.children).forEach(el => {
+        if (el.tagName === 'H2') {
+          flush();
+          currentH2 = el; sectionVisible = 0;
+        } else {
+          const hit = !q || el.dataset.search.includes(q);
+          el.style.display = hit ? '' : 'none';
+          if (hit) { sectionVisible++; visibleTotal++; }
+        }
+      });
+      flush();
+      noresultEl.style.display = (q && visibleTotal === 0) ? 'block' : 'none';
+    }
+    filterEl.addEventListener('input', applyFilter);
 
     function renderError(err) {
-      statusEl.innerHTML = `
-        <div>Error: ${err.message}</div>
-        <button id="retry">Reload</button>`;
+      statusEl.textContent = '';
+      const msg = document.createElement('div');
+      msg.textContent = 'Error: ' + err.message;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = 'Reload';
+      btn.addEventListener('click', loadLinks);
+      statusEl.append(msg, btn);
       statusEl.className = 'message error';
-      document.getElementById('retry').onclick = loadLinks;
+      statusEl.style.display = '';
     }
 
+    // 読み込みは最初に1回だけ。あとはタブに戻ってきたとき、
+    // 前の読み込みから60秒以上たっていたらだけ取り直す。
     loadLinks();
-    setInterval(loadLinks, INTERVAL);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && Date.now() - lastLoadAt >= REFRESH_MIN_MS) loadLinks();
+    });
+    window.addEventListener('focus', () => {
+      if (Date.now() - lastLoadAt >= REFRESH_MIN_MS) loadLinks();
+    });
   </script>
 </body>
 </html>
